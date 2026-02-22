@@ -1,0 +1,55 @@
+*{margin: 0;}
+*{padding: 0;}
+*{box-sizing: border-box;}
+
+/* ===== Gradient Background Sections ===== */
+
+.about-section {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    padding: 80px 0;
+}
+
+.projects-section {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    padding: 100px 0;
+}
+
+.custom-card {
+    border: none;
+    border-radius: 20px;
+    transition: all 0.4s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.custom-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+.contact-section {
+    background: linear-gradient(135deg, #232526, #414345);
+    color: white;
+    padding: 80px 0;
+}
+
+/* Card Styling */
+.custom-card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Contact Form Styling */
+.contact-form {
+    background: white;
+    color: black;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
