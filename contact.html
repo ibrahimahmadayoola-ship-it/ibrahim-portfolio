@@ -7,37 +7,46 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <section class="contact-section">
     <div class="container">
-        <h2 class="text-center mb-5 fw-bold">Get In Touch</h2>
+        <!-- Section Header -->
+        <div class="text-center mb-5">
+            <h2 class="fw-bold display-5">Contact Me</h2>
+            <p class="lead" style="line-height: 1.7;">
+                Have a project idea, question, or want to collaborate? Fill out the form below and I’ll get back to you as soon as possible.
+            </p>
+        </div>
 
         <div class="row justify-content-center">
-            <div class="col-md-6">
-                <div class="contact-form">
+            <div class="col-md-7">
+                <div class="contact-form p-5">
 
                     <form id="contactForm">
 
-                        <div class="mb-3">
-                            <label class="form-label">Full Name</label>
-                            <input type="text" id="name" class="form-control">
+                        <!-- Full Name -->
+                        <div class="mb-4">
+                            <label for="name" class="form-group mb-5 form-label fw-semibold">Full Name</label>
+                            <input type="text" id="name" class="form-control input-field" placeholder="Enter your full name" required>
                             <small class="text-danger" id="nameError"></small>
                         </div>
 
-                        <div class="mb-3">
-                            <label class="form-label">Email Address</label>
-                            <input type="email" id="email" class="form-control">
+                        <!-- Email -->
+                        <div class="mb-4">
+                            <label for="email" class="form-label fw-semibold">Email Address</label>
+                            <input type="email" id="email" class="form-control input-field" placeholder="Enter your email" required>
                             <small class="text-danger" id="emailError"></small>
                         </div>
 
-                        <div class="mb-3">
-                            <label class="form-label">Message</label>
-                            <textarea id="message" rows="4" class="form-control"></textarea>
+                        <!-- Message -->
+                        <div class="mb-4">
+                            <label for="message" class="form-label fw-semibold">Message</label>
+                            <textarea id="message" rows="4" class="form-control input-field" placeholder="Type your message here..." required></textarea>
                             <small class="text-danger" id="messageError"></small>
                         </div>
 
-                        <button type="submit" class="btn btn-dark w-100">
-                            Send Message
-                        </button>
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-dark w-100 fw-bold py-2">Send Message</button>
 
                     </form>
 
@@ -46,7 +55,5 @@
         </div>
     </div>
 </section>
-
-<script src="script.js"></script>
 </body>
 </html>

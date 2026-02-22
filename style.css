@@ -4,16 +4,68 @@
 
 /* ===== Gradient Background Sections ===== */
 
+/* About Section */
 .about-section {
-    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); /* Dark gradient */
     color: white;
-    padding: 80px 0;
+    padding: 120px 0;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+}
+
+/* Cards inside About Section */
+.about-card {
+    background: rgba(255, 255, 255, 0.05); /* subtle transparency */
+    border-radius: 15px;
+    padding: 30px 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.about-section h5 {
+    letter-spacing: 0.5px;
+}
+
+.about-section p {
+    font-size: 0.95rem;
 }
 
 .projects-section {
     background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
     color: white;
-    padding: 100px 0;
+    padding: 120px 0; /* More spacing top & bottom */
+}
+
+.custom-card {
+    border: none;
+    border-radius: 20px;
+    transition: all 0.4s ease;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    padding: 25px; /* Inner card spacing */
+}
+
+.custom-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.35);
+}
+
+.card-title {
+    letter-spacing: 0.5px; /* Slight spacing between letters */
+}
+
+.card-text {
+    letter-spacing: 0.3px; /* Slight spacing for readability */
+    font-size: 0.95rem;
+}
+
+.btn {
+    border-radius: 12px;
+    font-size: 0.95rem;
 }
 
 .custom-card {
@@ -28,28 +80,47 @@
     box-shadow: 0 15px 30px rgba(0,0,0,0.4);
 }
 
+/* Contact Section */
 .contact-section {
-    background: linear-gradient(135deg, #232526, #414345);
+    background: linear-gradient(135deg, #232526, #414345); /* Dark gradient */
     color: white;
-    padding: 80px 0;
+    padding: 120px 0;
+    font-family: 'Poppins', sans-serif;
 }
 
-/* Card Styling */
-.custom-card {
-    border: none;
-    border-radius: 15px;
-    transition: transform 0.3s ease;
-}
-
-.custom-card:hover {
-    transform: translateY(-10px);
-}
-
-/* Contact Form Styling */
+/* Form Box */
 .contact-form {
-    background: white;
-    color: black;
-    padding: 40px;
-    border-radius: 15px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    background: #fff; /* White for contrast */
+    color: #000;
+    border-radius: 20px;
+    padding: 50px 40px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* Input Fields */
+.input-field {
+    border: 2px solid #ccc;  /* Thickness */
+    border-radius: 12px;     /* Rounded edges */
+    padding: 14px 18px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.input-field:focus {
+    border-color: #007bff; /* Highlight color */
+    box-shadow: 0 0 12px rgba(0,123,255,0.3);
+    outline: none;
+}
+
+/* Submit Button */
+.contact-form .btn {
+    border-radius: 12px;
+    font-size: 1rem;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.contact-form .btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
 }
